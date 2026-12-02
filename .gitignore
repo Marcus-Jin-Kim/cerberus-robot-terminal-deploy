@@ -3,3 +3,10 @@ cb_pid_terminal.txt
 cb-env/
 cb_env/*
 ROBOT_UUID
+WSHOME
+WSMB
+WSROBOTDIRNAME
+cb_domain_bridge_config.yaml
+cb_terminal_server/__pycache__/
+cerberus/
+logs/
