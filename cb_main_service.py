@@ -9,7 +9,7 @@ import urllib.request
 import yaml
 import json
 
-_SKYNET_SERVER_HOSTNAMES_ = ["192.168.137.1", "192.168.0.20", "192.168.77.7"]
+_SKYNET_SERVER_HOSTNAMES_ = ["192.168.8.185"]
 
 # _CONST_CB_ROBOT_TYPE_UGV_RPI_ = "UGV_RPI"
 # _CONST_CB_ROBOT_TYPE_UGV_JETSON =  "UGV_JETSON"
@@ -254,6 +254,8 @@ def main(_get_config_max_retry = 30, start_ros=True, start_terminal=True):  # 3 
             raise Exception(f"failed to start docker container {ros2_container_name}")
         
         time.sleep(5) # just give some time
+
+        os.system(f"docker exec -it {ros2_container_name} /bin/bash -c 'service ssh start'")
 
         print(f"[DOCK] starting subsystems...")
 
