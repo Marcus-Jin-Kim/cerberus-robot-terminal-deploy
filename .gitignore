@@ -6,6 +6,7 @@ ROBOT_UUID
 WSHOME
 WSMB
 WSROBOTDIRNAME
+cerberus/
 cb_domain_bridge_config.yaml
 cb_terminal_server/__pycache__/
 cerberus/
