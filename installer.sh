@@ -10,8 +10,6 @@ SCRIPT_DIR=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 
 cd "$SCRIPT_DIR"
 
-echo "$PWD"
-
 if ! sudo -v; then
     print_error "Sudo command failed. Please ensure you have sudo privileges. "
     print_error "installation failed."
