@@ -255,6 +255,8 @@ def main(_get_config_max_retry = 30, start_ros=True, start_terminal=True):  # 3 
         
         time.sleep(5) # just give some time
 
+        os.system(f"docker exec -it {ros2_container_name} /bin/bash -c 'service ssh start'")
+
         print(f"[DOCK] starting subsystems...")
 
         # build ros2 docker params
